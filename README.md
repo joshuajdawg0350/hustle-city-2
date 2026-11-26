@@ -8,4 +8,4 @@ No ads. We never sell your information.
 
 **No fancy logos. Just quality products.**
 
-(c) J-Dawgs Industries
+(c) J-Dawgs Industries LLC
